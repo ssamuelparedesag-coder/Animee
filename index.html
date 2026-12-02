@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Quiz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="quiz-card">
+        <div class="badge">QUIZ</div>
+        <h1>Anime <span>Challenge</span></h1>
+        <div class="question">
+            <span class="question-number">01</span>
+            <h2>¿Quién es el protagonista de Dragon Ball?</h2>
+        </div>
+
+        <div class="answer-area">
+            <label for="respuesta">Tu respuesta</label>
+            <input type="text" id="respuesta" placeholder="Escribe tu respuesta aquí" autocomplete="off">
+            <button onclick="comprobarRespuesta()" type="button" id="verificar">Verificar respuesta</button>
+        </div>
+
+        <h2 id="resultado" aria-live="polite"></h2>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>      
